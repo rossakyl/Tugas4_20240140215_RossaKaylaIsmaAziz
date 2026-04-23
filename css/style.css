@@ -1,0 +1,187 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ================= BODY ================= */
+body{
+    min-height:100vh;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#f8f8f8 0%, #f3f1ee 45%, #ece8e3 100%);
+    padding:40px 20px;
+    color:#2f2f2f;
+}
+
+/* ================= CONTAINER ================= */
+.container{
+    max-width:1300px;
+    margin:auto;
+}
+
+/* ================= TITLE ================= */
+.main-title{
+    font-family:'Playfair Display',serif;
+    font-size:48px;
+    font-weight:700;
+    text-align:center;
+    margin-bottom:12px;
+    letter-spacing:2px;
+    background:linear-gradient(135deg,#222,#6b5b4d,#9b8573);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+.subtitle{
+    text-align:center;
+    font-size:19px;
+    font-weight:500;
+    color:#5c5248;
+    background:rgba(255,255,255,0.75);
+    width:100%;
+    padding:14px;
+    border-radius:50px;
+    margin-bottom:32px;
+    border:1px solid rgba(0,0,0,0.05);
+}
+
+/* ================= TABLE ================= */
+.aesthetic-table{
+    width:95%;
+    border-collapse:collapse;
+    background:rgba(255,255,255,0.92);
+    border-radius:28px;
+    overflow:hidden;
+    box-shadow:0 20px 40px rgba(0,0,0,0.08);
+}
+
+/* ================= HEADER ================= */
+.table-header{
+    background:linear-gradient(135deg,#2f2f2f,#5e5248,#8d7764);
+}
+
+.header-text{
+    font-family:'Playfair Display',serif;
+    font-size:18px;
+    font-weight:600;
+    color:white;
+    letter-spacing:1px;
+}
+
+.aesthetic-table th{
+    padding:20px 15px;
+    text-align:center;
+}
+
+/* ================= ROW ================= */
+.table-row{
+    border-bottom:1px solid rgba(0,0,0,0.06);
+    transition:0.3s ease;
+}
+
+.table-row:hover{
+    background:#f8f5f2;
+    transform:scale(1.003);
+}
+
+/* ================= IMAGE ================= */
+.img-cell{
+    padding:18px 12px;
+    text-align:center;
+}
+
+.img-cell img{
+    width:95px;
+    height:95px;
+    object-fit:contain;
+    background:#fff;
+    padding:6px;
+    border-radius:18px;
+    border:1px solid #eee;
+    box-shadow:0 8px 18px rgba(0,0,0,0.08);
+    transition:0.3s ease;
+}
+
+.img-cell img:hover{
+    transform:scale(1.05);
+}
+
+/* ================= INFO ================= */
+.info-cell{
+    padding:18px 14px;
+    vertical-align:middle;
+}
+
+.product-name{
+    font-family:'Playfair Display',serif;
+    font-size:18px;
+    font-weight:700;
+    color:#2f2f2f;
+    margin-bottom:7px;
+}
+
+.product-price{
+    font-size:18px;
+    font-weight:700;
+    color:#8d7764;
+    margin-bottom:8px;
+}
+
+.product-desc{
+    font-size:13px;
+    color:#666;
+    margin-bottom:7px;
+}
+
+.product-cat{
+    font-size:12px;
+    background:#f1ece7;
+    color:#5e5248;
+    padding:5px 12px;
+    border-radius:30px;
+    display:inline-block;
+    font-weight:500;
+}
+
+/* ================= FOOTER ================= */
+.footer-note{
+    text-align:center;
+    margin-top:38px;
+    font-family:'Playfair Display',serif;
+    font-size:18px;
+    color:#5c5248;
+    background:rgba(255,255,255,0.8);
+    width:fit-content;
+    margin-left:auto;
+    margin-right:auto;
+    padding:12px 30px;
+    border-radius:50px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.05);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width:900px){
+
+.aesthetic-table{
+    width:100%;
+    font-size:12px;
+}
+
+.img-cell img{
+    width:70px;
+    height:70px;
+}
+
+.product-name{
+    font-size:14px;
+}
+
+.product-price{
+    font-size:15px;
+}
+
+.main-title{
+    font-size:36px;
+}
+
+}
